@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Star, Quote } from "lucide-react";
+import { Star, Quote, ExternalLink } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 
 const reviews = [
@@ -120,6 +120,18 @@ export function Testimonials() {
               ))}
             </motion.div>
           </AnimatePresence>
+        </div>
+
+        <div className="flex justify-center mt-10">
+          <a
+            href="https://www.google.com/maps/place/Attarklusservice/@52.0375603,5.6314618,8z/data=!3m1!4b1!4m6!3m5!1s0x2ce97adcef55dc2d:0x20b09d4e175dc1fb!8m2!3d52.0375603!4d5.6314618!16s%2Fg%2F11z8vs9_nw?authuser=0&hl=nl"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary inline-flex items-center gap-2"
+          >
+            {lang === "nl" ? "Bekijk onze Google-reviews" : "شاهد تقييماتنا على Google"}
+            <ExternalLink className="h-4 w-4" />
+          </a>
         </div>
       </div>
     </section>

@@ -38,6 +38,10 @@ function ContactPage() {
               {t("contact.pageTitle")}
             </h1>
             <p className="max-w-2xl mx-auto text-slate-600">{t("contact.description")}</p>
+            <p className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-slate-800">
+              <MapPin className="h-4 w-4 text-orange shrink-0" />
+              {t("common.serviceArea")}
+            </p>
           </motion.div>
 
           {/* contact info cards */}

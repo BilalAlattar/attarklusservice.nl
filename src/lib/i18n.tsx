@@ -31,18 +31,20 @@ export const translations: Dict = {
   "services.more": { nl: "Meer Diensten Bekijken", ar: "عرض المزيد من الخدمات" },
   "services.less": { nl: "Minder Tonen", ar: "عرض أقل" },
 
-  "about.title": { nl: "Meer dan 7 jaar vakmanschap en persoonlijke service", ar: "أكثر من 7 سنوات خبرة وحرفية شخصية" },
+  "about.title": { nl: "Meer dan 15 jaar vakmanschap en persoonlijke service", ar: "أكثر من 15 سنة خبرة وحرفية شخصية" },
   "about.lead": {
     nl: "Attar Klusservice levert renovatie- en onderhoudswerkzaamheden met een scherp oog voor detail, betrouwbaarheid en afwerking op topniveau.",
     ar: "تقدم Attar Klusservice أعمال التجديد والصيانة بعين دقيقة للتفاصيل والموثوقية وتشطيب فائق.",
   },
   "about.body": {
-    nl: "Sinds de oprichting zeven jaar geleden heeft ons team een reputatie opgebouwd voor verzorgde projecten, transparante offertes en duurzame resultaten. We combineren moderne technieken met traditionele vakkennis en werken volgens duidelijke afspraken. Uw woning wordt behandeld alsof het ons eigen huis is.",
-    ar: "منذ تأسيسنا قبل أكثر من سبع سنوات، بنينا سمعة قوية في تنفيذ المشاريع بدقة، عروض أسعار واضحة، ونتائج تدوم. نمزج بين تقنيات حديثة وخبرة تقليدية، ونعمل وفق اتفاقيات شفافة. منزلكم يُعالج كما لو كان منزلنا الخاص.",
+    nl: "Met meer dan 15 jaar ervaring in timmerwerk, renovatie en afwerking helpt Attar Klusservice u aan een strak en netjes resultaat. We combineren moderne technieken met traditionele vakkennis en werken volgens duidelijke afspraken. Uw woning wordt behandeld alsof het ons eigen huis is.",
+    ar: "بخبرة تزيد عن 15 سنة في أعمال النجارة والتجديد والتشطيب، تساعدكم Attar Klusservice في الحصول على نتيجة متقنة ونظيفة. نمزج بين تقنيات حديثة وخبرة تقليدية، ونعمل وفق اتفاقيات شفافة. منزلكم يُعالج كما لو كان منزلنا الخاص.",
   },
   "about.stat1": { nl: "Jaren Ervaring", ar: "سنوات الخبرة" },
   "about.stat2": { nl: "Tevreden Klanten", ar: "عملاء راضون" },
   "about.stat3": { nl: "Projecten Voltooid", ar: "مشاريع منجزة" },
+  "about.whatsapp": { nl: "Buiten openingstijden bereikbaar via WhatsApp", ar: "متاحون خارج أوقات العمل عبر واتساب" },
+  "common.serviceArea": { nl: "Werkzaam in heel Nederland, vanuit Geldrop.", ar: "نعمل في جميع أنحاء هولندا، انطلاقاً من Geldrop." },
 
   "contact.title": { nl: "Contact & Feedback", ar: "اتصال وملاحظات" },
   "contact.name": { nl: "Naam", ar: "الاسم" },
@@ -134,6 +136,12 @@ export const translations: Dict = {
   "s.customcarpentry.d": {
     nl: "Elke ruimte is uniek. Daarom maken wij maatwerk meubels, kasten en houtconstructies volledig afgestemd op uw wensen en beschikbare ruimte. Functionaliteit, kwaliteit en design komen samen in één oplossing.",
     ar: "كل مساحة فريدة من نوعها. لذا نصنع لك أثاثاً وخزائن وتراكيب خشبية مصممة بالكامل وفق احتياجاتك وأبعاد مساحتك. وظيفية وجودة وتصميم راقٍ في حل واحد متكامل.",
+  },
+
+  "s.cabinets.t": { nl: "Maatwerkkasten", ar: "خزائن حسب الطلب" },
+  "s.cabinets.d": {
+    nl: "Maatwerkkasten en inbouwkasten, volledig op maat gemaakt voor uw ruimte. Van nis tot plafond, inclusief hanggedeelte, legplanken, lades en verlichting. Leidingen en meters werken wij netjes weg, maar blijven bereikbaar.",
+    ar: "خزائن حسب الطلب وخزائن مدمجة، مصنوعة بالكامل وفق مقاسات مساحتكم. من الكوة حتى السقف، مع قسم للتعليق ورفوف وأدراج وإضاءة. نُخفي الأنابيب والعدادات بشكل أنيق مع إبقائها في متناول اليد.",
   },
 
   "contact.formLead": {

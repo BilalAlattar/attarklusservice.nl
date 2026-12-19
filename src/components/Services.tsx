@@ -26,6 +26,12 @@ const services: { img: string; titleKey: Key; descKey: Key; bullets: { nl: strin
       { nl: "Plinten en afwerking", ar: "تركيب الحواف والتشطيبات النهائية" },
       { nl: "Houten constructies en interieurwerk", ar: "إنشاءات خشبية وأعمال داخلية" },
     ] },
+  { img: carpentry, titleKey: "s.cabinets.t", descKey: "s.cabinets.d",
+    bullets: [
+      { nl: "Van nis tot plafond", ar: "من الكوة حتى السقف" },
+      { nl: "Hanggedeelte, legplanken, lades en verlichting", ar: "قسم للتعليق ورفوف وأدراج وإضاءة" },
+      { nl: "Leidingen en meters netjes weggewerkt, maar bereikbaar", ar: "إخفاء الأنابيب والعدادات بأناقة مع إبقائها في المتناول" },
+    ] },
   { img: flooring, titleKey: "s.flooring.t", descKey: "s.flooring.d",
     bullets: [
       { nl: "Laminaat leggen", ar: "تركيب أرضيات اللامينيت" },

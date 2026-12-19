@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { ArrowRight, Shield, Award, Clock, Sparkles } from "lucide-react";
+import { ArrowRight, Shield, Award, Clock, Sparkles, MapPin } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { Gallery } from "@/components/Gallery";
 import { HowItWorks } from "@/components/HowItWorks";
@@ -73,6 +73,15 @@ function Home() {
             >
               {t("hero.subtitle")}
             </motion.p>
+            <motion.p
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.9 }}
+              className="flex items-center gap-2 text-sm md:text-base font-semibold text-white mb-8 -mt-4"
+            >
+              <MapPin className="h-4 w-4 text-orange shrink-0" />
+              {t("common.serviceArea")}
+            </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -98,7 +107,7 @@ function Home() {
               {[
                 { icon: Award, n: "15+", l: t("about.stat1") },
                 { icon: Shield, n: "500+", l: t("about.stat2") },
-                { icon: Clock, n: "24/7", l: "Service" },
+                { icon: Clock, n: "", l: t("about.whatsapp") },
               ].map((s, i) => (
                 <motion.div
                   key={i}
@@ -108,8 +117,14 @@ function Home() {
                   className="rounded-3xl bg-slate-900/70 p-6 text-white"
                 >
                   <s.icon className="h-5 w-5 text-orange mb-3" />
-                  <div className="font-display font-black text-3xl mb-2">{s.n}</div>
-                  <div className="text-sm text-slate-200 uppercase tracking-wider">{s.l}</div>
+                  {s.n ? (
+                    <>
+                      <div className="font-display font-black text-3xl mb-2">{s.n}</div>
+                      <div className="text-sm text-slate-200 uppercase tracking-wider">{s.l}</div>
+                    </>
+                  ) : (
+                    <div className="font-display font-bold text-lg leading-snug">{s.l}</div>
+                  )}
                 </motion.div>
               ))}
             </div>
