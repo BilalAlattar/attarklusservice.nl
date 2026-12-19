@@ -14,6 +14,7 @@ import insulation from "@/assets/service-insulation.jpg";
 import wallpaper from "@/assets/service-wallpaper.jpg";
 import doorpainting from "@/assets/service-doorpainting.jpg";
 import customcarpentry from "@/assets/service-customcarpentry.jpg";
+import cabinets from "@/assets/service-cabinets.jpg";
 
 type Key = keyof typeof translations;
 
@@ -26,7 +27,7 @@ const services: { img: string; titleKey: Key; descKey: Key; bullets: { nl: strin
       { nl: "Plinten en afwerking", ar: "تركيب الحواف والتشطيبات النهائية" },
       { nl: "Houten constructies en interieurwerk", ar: "إنشاءات خشبية وأعمال داخلية" },
     ] },
-  { img: carpentry, titleKey: "s.cabinets.t", descKey: "s.cabinets.d",
+  { img: cabinets, titleKey: "s.cabinets.t", descKey: "s.cabinets.d",
     bullets: [
       { nl: "Van nis tot plafond", ar: "من الكوة حتى السقف" },
       { nl: "Hanggedeelte, legplanken, lades en verlichting", ar: "قسم للتعليق ورفوف وأدراج وإضاءة" },
